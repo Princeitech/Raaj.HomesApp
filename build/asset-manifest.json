@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/RaajHomes.App/static/css/main.1ec69a16.css",
+    "main.js": "/RaajHomes.App/static/js/main.b8b19101.js",
+    "index.html": "/RaajHomes.App/index.html",
+    "main.1ec69a16.css.map": "/RaajHomes.App/static/css/main.1ec69a16.css.map",
+    "main.b8b19101.js.map": "/RaajHomes.App/static/js/main.b8b19101.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1ec69a16.css",
+    "static/js/main.b8b19101.js"
+  ]
+}
